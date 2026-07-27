@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J. Santos Ar Condicionado | Instalação, Manutenção e Higienização em SP</title>
+<meta name="description" content="Instalação, manutenção, higienização e carga de gás de ar-condicionado em toda a Grande São Paulo. Atendimento residencial e comercial, orçamento sem compromisso.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jsantosarcondicionado.com.br/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="J. Santos Ar Condicionado | Conforto térmico para sua casa ou empresa">
+<meta property="og:description" content="Instalação, manutenção, higienização e carga de gás. Atendimento rápido em toda a Grande São Paulo.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="J. Santos Ar Condicionado">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPihcRYJ6+2rTaN0xU2rmt7C+cJDp0oiSPl3wjZo3vmuqcgOU39JZKzA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<style>
+  :root{
+    --blue: #4F93DD;
+    --blue-deep: #0D3A6B;
+    --blue-soft: rgba(79,147,221,0.13);
+    --red: #E5504A;
+    --red-deep: #C13B35;
+    --ink: #EDF2F7;
+    --ink-soft: #93A1B0;
+    --bg: #0A0E13;
+    --gray-bg: #121821;
+    --line: rgba(255,255,255,0.09);
+    --white: #FFFFFF;
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow: 0 8px 30px rgba(0,0,0,0.35);
+    --shadow-lg: 0 24px 60px rgba(0,0,0,0.5);
+    --ease: cubic-bezier(.22,.61,.36,1);
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    font-family:'Inter', -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Space Grotesk', 'Inter', sans-serif;
+    font-weight:600;
+    letter-spacing:-0.02em;
+    color: var(--ink);
+  }
+
+  img,svg{ display:block; max-width:100%; }
+  a{ text-decoration:none; color:inherit; }
+  ul{ list-style:none; }
+  button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+
+  .container{
+    width:100%;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  section{ position:relative; }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color: var(--blue);
+    margin-bottom:16px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:16px; height:2px;
+    background: var(--red);
+    border-radius:2px;
+  }
+
+  /* ---------- Focus visibility ---------- */
+  a:focus-visible, button:focus-visible{
+    outline: 2px solid var(--blue);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:fixed;
+    top:0; left:0; right:0;
+    z-index:1000;
+    background: rgba(10,14,19,0.72);
+    backdrop-filter: blur(14px) saturate(160%);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    border-bottom:1px solid transparent;
+    transition: border-color .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  header.site.scrolled{
+    border-bottom-color: var(--line);
+    box-shadow: 0 2px 24px rgba(0,0,0,0.3);
+  }
+  .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    height:76px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700;
+    font-size:19px;
+    color: var(--ink);
+  }
+  .brand-mark{
+    width:36px; height:36px;
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  .brand-mark svg{ width:100%; height:100%; }
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:34px;
+  }
+  .nav-links a{
+    font-size:14.5px;
+    font-weight:500;
+    color: var(--ink-soft);
+    transition: color .2s var(--ease);
+    position:relative;
+  }
+  .nav-links a::after{
+    content:"";
+    position:absolute; left:0; bottom:-6px;
+    width:0; height:2px;
+    background: var(--red);
+    border-radius:2px;
+    transition: width .25s var(--ease);
+  }
+  .nav-links a:hover{ color: var(--white); }
+  .nav-links a:hover::after{ width:100%; }
+
+  .nav-actions{ display:flex; align-items:center; gap:14px; }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:12px 24px;
+    border-radius: 999px;
+    font-size:14.5px;
+    font-weight:600;
+    white-space:nowrap;
+    transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease);
+  }
+  .btn-primary{
+    background: var(--red);
+    color:#fff;
+    box-shadow: 0 8px 20px rgba(214,66,60,0.28);
+  }
+  .btn-primary:hover{
+    background: var(--red-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(214,66,60,0.36);
+  }
+  .btn-secondary{
+    background: var(--blue-soft);
+    color: var(--blue);
+    border:1px solid rgba(79,147,221,0.25);
+  }
+  .btn-secondary:hover{
+    background: rgba(79,147,221,0.22);
+    transform: translateY(-2px);
+  }
+  .btn-ghost{
+    color: var(--ink);
+    border:1px solid var(--line);
+    background: rgba(255,255,255,0.03);
+  }
+  .btn-ghost:hover{ border-color: var(--blue); color: var(--blue); }
+  .btn-sm{ padding:9px 18px; font-size:13.5px; }
+
+  .menu-toggle{
+    display:none;
+    width:40px; height:40px;
+    align-items:center; justify-content:center;
+    border-radius:10px;
+  }
+  .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after{
+    content:"";
+    display:block;
+    width:20px; height:2px;
+    background: var(--ink);
+    border-radius:2px;
+    position:relative;
+    transition: transform .25s var(--ease), opacity .25s var(--ease);
+  }
+  .menu-toggle span::before{ position:absolute; top:-6px; }
+  .menu-toggle span::after{ position:absolute; top:6px; }
+  .menu-toggle.open span{ background:transparent; }
+  .menu-toggle.open span::before{ top:0; transform: rotate(45deg); }
+  .menu-toggle.open span::after{ top:0; transform: rotate(-45deg); }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:168px 0 120px;
+    background:
+      radial-gradient(1000px 500px at 85% -10%, rgba(79,147,221,0.16), transparent 60%),
+      radial-gradient(700px 400px at 0% 100%, rgba(229,80,74,0.10), transparent 60%),
+      var(--bg);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items:center;
+    gap:48px;
+  }
+  .hero-copy h1{
+    font-size:clamp(34px, 4.6vw, 56px);
+    line-height:1.08;
+    margin-bottom:22px;
+  }
+  .hero-copy h1 em{
+    font-style:normal;
+    background: linear-gradient(100deg, #7FB3EA 15%, var(--blue) 85%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .hero-copy p.lead{
+    font-size:17.5px;
+    color: var(--ink-soft);
+    max-width:480px;
+    margin-bottom:34px;
+  }
+  .hero-actions{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:40px; }
+  .hero-meta{
+    display:flex;
+    gap:28px;
+    flex-wrap:wrap;
+  }
+  .hero-meta div{ display:flex; align-items:center; gap:10px; }
+  .hero-meta i{ color: var(--blue); font-size:15px; }
+  .hero-meta span{ font-size:13.5px; color: var(--ink-soft); font-weight:500; }
+
+  /* Hero illustration */
+  .hero-visual{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .visual-card{
+    position:relative;
+    width:100%;
+    max-width:460px;
+    aspect-ratio: 1 / 1.02;
+    border-radius: 28px;
+    background: linear-gradient(155deg, rgba(255,255,255,0.06), rgba(79,147,221,0.10));
+    border:1px solid rgba(255,255,255,0.10);
+    box-shadow: var(--shadow-lg);
+    backdrop-filter: blur(6px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    animation: float 7s ease-in-out infinite;
+  }
+  .visual-card::before{
+    content:"";
+    position:absolute;
+    inset:-1px;
+    border-radius:28px;
+    padding:1px;
+    background: linear-gradient(155deg, rgba(79,147,221,0.4), rgba(229,80,74,0.2));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events:none;
+  }
+  @keyframes float{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(-10px); }
+  }
+
+  /* ---------- Sections shared ---------- */
+  .section{ padding:110px 0; }
+  .section-alt{ background: var(--gray-bg); }
+  .section-head{
+    max-width:600px;
+    margin-bottom:56px;
+  }
+  .section-head h2{
+    font-size:clamp(28px, 3.4vw, 38px);
+    line-height:1.15;
+    margin-bottom:14px;
+  }
+  .section-head p{
+    color: var(--ink-soft);
+    font-size:16.5px;
+  }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+
+  /* ---------- Reveal ---------- */
+  .reveal{
+    opacity:0;
+    transform: translateY(18px);
+    transition: opacity .7s var(--ease), transform .7s var(--ease);
+  }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* ---------- Sobre ---------- */
+  .about-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:64px;
+    align-items:center;
+  }
+  .about-stats{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+  .stat-card{
+    background: var(--gray-bg);
+    border:1px solid var(--line);
+    border-radius: var(--radius);
+    padding:26px 22px;
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+  }
+  .stat-card:hover{
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+    border-color: rgba(79,147,221,0.3);
+  }
+  .stat-card .num{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:30px;
+    font-weight:700;
+    color: var(--blue);
+    margin-bottom:6px;
+  }
+  .stat-card .lab{ font-size:13.5px; color: var(--ink-soft); }
+  .about-copy p{ color: var(--ink-soft); margin-bottom:16px; font-size:16px; }
+
+  /* ---------- Serviços ---------- */
+  .services-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:22px;
+  }
+  .service-card{
+    background: var(--gray-bg);
+    border:1px solid var(--line);
+    border-radius: var(--radius);
+    padding:32px 26px;
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+  }
+  .service-card:hover{
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(79,147,221,0.28);
+  }
+  .service-icon{
+    width:48px; height:48px;
+    border-radius:12px;
+    background: var(--blue-soft);
+    color: var(--blue);
+    display:flex; align-items:center; justify-content:center;
+    font-size:19px;
+    margin-bottom:20px;
+    transition: background .3s var(--ease), color .3s var(--ease);
+  }
+  .service-card:hover .service-icon{
+    background: var(--blue);
+    color:#fff;
+  }
+  .service-card h3{ font-size:18px; margin-bottom:8px; }
+  .service-card p{ color: var(--ink-soft); font-size:14.5px; margin-bottom:18px; }
+  .service-card a.link{
+    font-size:13.5px;
+    font-weight:600;
+    color: var(--red);
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .service-card a.link i{ font-size:11px; transition: transform .2s var(--ease); }
+  .service-card a.link:hover i{ transform: translateX(3px); }
+
+  /* ---------- Diferenciais ---------- */
+  .diff-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:2px;
+    background: var(--line);
+    border-radius: var(--radius);
+    overflow:hidden;
+    border:1px solid var(--line);
+  }
+  .diff-item{
+    background: var(--gray-bg);
+    padding:36px 30px;
+    transition: background .3s var(--ease);
+  }
+  .diff-item:hover{ background: rgba(79,147,221,0.10); }
+  .diff-item i{
+    font-size:20px;
+    color: var(--red);
+    margin-bottom:16px;
+  }
+  .diff-item h3{ font-size:16px; margin-bottom:6px; }
+  .diff-item p{ font-size:14px; color: var(--ink-soft); }
+
+  /* ---------- Como funciona ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:24px;
+    position:relative;
+  }
+  .step{ position:relative; padding-top:8px; }
+  .step .step-num{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:14px;
+    font-weight:700;
+    color:#fff;
+    background: var(--blue);
+    width:34px; height:34px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:20px;
+  }
+  .step h3{ font-size:17px; margin-bottom:8px; }
+  .step p{ font-size:14.5px; color: var(--ink-soft); }
+
+  /* ---------- FAQ ---------- */
+  .faq-list{ max-width:760px; margin:0 auto; }
+  .faq-item{
+    border-bottom:1px solid var(--line);
+  }
+  .faq-q{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:24px 4px;
+    text-align:left;
+    font-size:16.5px;
+    font-weight:600;
+    color: var(--ink);
+  }
+  .faq-q i{
+    color: var(--blue);
+    transition: transform .3s var(--ease);
+    flex-shrink:0;
+  }
+  .faq-item.open .faq-q i{ transform: rotate(45deg); }
+  .faq-a{
+    max-height:0;
+    overflow:hidden;
+    transition: max-height .35s var(--ease);
+  }
+  .faq-a p{
+    padding:0 4px 24px;
+    color: var(--ink-soft);
+    font-size:15px;
+    max-width:640px;
+  }
+
+  /* ---------- CTA ---------- */
+  .cta-section{
+    padding:100px 0;
+  }
+  .cta-box{
+    background: linear-gradient(135deg, var(--blue-deep), var(--blue));
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius: 28px;
+    padding:70px 60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-box::before{
+    content:"";
+    position:absolute;
+    width:420px; height:420px;
+    border-radius:50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 65%);
+    top:-160px; right:-120px;
+  }
+  .cta-box h2{ color:#fff; font-size:clamp(24px,3vw,32px); margin-bottom:10px; max-width:460px; }
+  .cta-box p{ color: rgba(255,255,255,0.78); font-size:15.5px; max-width:420px; }
+  .cta-text{ position:relative; z-index:1; }
+  .cta-actions{ position:relative; z-index:1; display:flex; gap:14px; flex-shrink:0; }
+  .cta-box .btn-secondary{ background:#fff; color: var(--blue-deep); border:none; }
+  .cta-box .btn-secondary:hover{ background:#eef3fb; }
+  .cta-box .btn-ghost{ background:transparent; color:#fff; border:1px solid rgba(255,255,255,0.4); }
+  .cta-box .btn-ghost:hover{ border-color:#fff; }
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background: #060911;
+    color: rgba(255,255,255,0.65);
+    padding:70px 0 30px;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:50px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+  }
+  .footer-brand .brand{ color:#fff; margin-bottom:16px; }
+  .footer-brand p{ font-size:14px; max-width:280px; margin-bottom:18px; }
+  .footer-social{ display:flex; gap:10px; }
+  .footer-social a{
+    width:36px; height:36px;
+    border-radius:9px;
+    background: rgba(255,255,255,0.06);
+    display:flex; align-items:center; justify-content:center;
+    transition: background .2s var(--ease);
+  }
+  .footer-social a:hover{ background: var(--blue); color:#fff; }
+  .footer-col h4{
+    color:#fff;
+    font-size:14px;
+    margin-bottom:18px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+  }
+  .footer-col ul li{ margin-bottom:11px; }
+  .footer-col ul li a{ font-size:14.5px; transition: color .2s var(--ease); }
+  .footer-col ul li a:hover{ color:#fff; }
+  .footer-bottom{
+    padding-top:26px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+    font-size:13px;
+    color: rgba(255,255,255,0.45);
+  }
+
+  /* ---------- Floating WhatsApp ---------- */
+  .float-whats{
+    position:fixed;
+    bottom:26px; right:26px;
+    width:60px; height:60px;
+    border-radius:50%;
+    background: #22c55e;
+    color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-size:26px;
+    box-shadow: 0 10px 30px rgba(34,197,94,0.4);
+    z-index:900;
+    transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+  }
+  .float-whats::after{
+    content:"";
+    position:absolute; inset:0;
+    border-radius:50%;
+    box-shadow: 0 0 0 0 rgba(34,197,94,0.5);
+    animation: pulse 2.6s ease-out infinite;
+  }
+  .float-whats:hover{ transform: scale(1.08); box-shadow: 0 14px 34px rgba(34,197,94,0.5); }
+  @keyframes pulse{
+    0%{ box-shadow: 0 0 0 0 rgba(34,197,94,0.45); }
+    80%{ box-shadow: 0 0 0 18px rgba(34,197,94,0); }
+    100%{ box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-visual{ order:-1; max-width:360px; margin:0 auto 20px; }
+    .about-grid{ grid-template-columns:1fr; }
+    .services-grid{ grid-template-columns: repeat(2,1fr); }
+    .diff-grid{ grid-template-columns: repeat(2,1fr); }
+    .steps{ grid-template-columns: repeat(2,1fr); row-gap:36px; }
+    .footer-grid{ grid-template-columns: 1fr 1fr; row-gap:36px; }
+    .cta-box{ flex-direction:column; align-items:flex-start; padding:50px 34px; }
+  }
+
+  @media (max-width: 760px){
+    .nav-links{
+      position:fixed;
+      top:76px; left:0; right:0;
+      background: var(--bg);
+      flex-direction:column;
+      align-items:flex-start;
+      gap:0;
+      padding:8px 24px 20px;
+      border-bottom:1px solid var(--line);
+      transform: translateY(-8px);
+      opacity:0;
+      visibility:hidden;
+      transition: opacity .25s var(--ease), transform .25s var(--ease), visibility .25s;
+    }
+    .nav-links.open{ opacity:1; transform:translateY(0); visibility:visible; }
+    .nav-links a{ width:100%; padding:12px 0; border-bottom:1px solid var(--line); }
+    .nav-links a::after{ display:none; }
+    .nav-actions .btn-secondary{ display:none; }
+    .menu-toggle{ display:flex; }
+    .hero{ padding:140px 0 80px; }
+    .hero-actions{ flex-direction:column; align-items:stretch; }
+    .hero-meta{ flex-direction:column; gap:12px; }
+    .services-grid{ grid-template-columns:1fr; }
+    .diff-grid{ grid-template-columns:1fr; }
+    .steps{ grid-template-columns:1fr; }
+    .about-stats{ gap:14px; }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+    .cta-actions{ flex-direction:column; width:100%; }
+    .cta-actions .btn{ width:100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site" id="siteHeader">
+  <div class="container nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14 8 C24 14 28 26 20 40 C28 35 34 26 30 12" fill="none" stroke="#4F93DD" stroke-width="5" stroke-linecap="round"/>
+        <path d="M30 16 C36 22 38 30 32 38 C38 36 45 30 43 22 C41 27 37 24 37 18 C35 22 32 20 30 16 Z" fill="#E5504A"/>
+        <g transform="translate(33,32)" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 -6L0 6M-5 -3L5 3M-5 3L5 -3"/>
+        </g>
+      </svg>
+    </span>
+      J. Santos <span style="color:var(--blue-soft); font-weight:400;">|</span>&nbsp;Ar Condicionado
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="https://wa.me/5511953505974?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20com%20a%20J.%20Santos%20Ar%20Condicionado." class="btn btn-secondary" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Orçamento
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Grande São Paulo · Residencial & Comercial</span>
+        <h1>Ar-condicionado que funciona <em>quando você mais precisa</em>.</h1>
+        <p class="lead">Instalação, manutenção e higienização com uma equipe especializada, atendimento ágil e orçamento sem compromisso em toda a Grande São Paulo.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5511953505974?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20com%20a%20J.%20Santos%20Ar%20Condicionado." class="btn btn-primary" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Pedir orçamento agora
+          </a>
+          <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+        </div>
+        <div class="hero-meta">
+          <div><i class="fa-regular fa-clock"></i><span>Seg. a Sex., 08h às 17h</span></div>
+          <div><i class="fa-solid fa-location-dot"></i><span>Toda a Grande São Paulo</span></div>
+          <div><i class="fa-solid fa-shield-halved"></i><span>Equipe especializada</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <svg viewBox="0 0 400 420" width="100%" style="max-width:340px;" role="img" aria-label="Ilustração de um ar-condicionado emitindo ar frio">
+            <defs>
+              <linearGradient id="unitGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#E9EFF6"/>
+              </linearGradient>
+              <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#164C8C" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#164C8C" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="waveGrad2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3D7FC9" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#3D7FC9" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="3.2"/>
+              </filter>
+            </defs>
+
+            <!-- cold waves -->
+            <g stroke-linecap="round" fill="none">
+              <path class="wave wave1" d="M60 168 C 140 150, 170 210, 260 190 S 360 150, 400 168" stroke="url(#waveGrad1)" stroke-width="6" filter="url(#soft)"/>
+              <path class="wave wave2" d="M50 196 C 130 182, 165 236, 250 220 S 350 182, 396 200" stroke="url(#waveGrad2)" stroke-width="5" filter="url(#soft)"/>
+              <path class="wave wave3" d="M55 224 C 130 214, 160 258, 245 248 S 345 214, 392 230" stroke="url(#waveGrad1)" stroke-width="4" filter="url(#soft)"/>
+            </g>
+
+            <!-- snowflakes drifting -->
+            <g fill="#3D7FC9" opacity="0.55">
+              <g class="flake f1" transform="translate(120,250)"><path d="M0 -7L0 7M-6 -3.5L6 3.5M-6 3.5L6 -3.5" stroke="#3D7FC9" stroke-width="1.4"/></g>
+              <g class="flake f2" transform="translate(230,270)"><path d="M0 -6L0 6M-5 -3L5 3M-5 3L5 -3" stroke="#3D7FC9" stroke-width="1.3"/></g>
+              <g class="flake f3" transform="translate(300,240)"><path d="M0 -5L0 5M-4 -2.5L4 2.5M-4 2.5L4 -2.5" stroke="#3D7FC9" stroke-width="1.2"/></g>
+            </g>
+
+            <!-- AC unit body -->
+            <g transform="translate(60,40)">
+              <rect x="0" y="0" width="280" height="96" rx="22" fill="url(#unitGrad)" stroke="#D7E1EE" stroke-width="1.5"/>
+              <rect x="20" y="30" width="240" height="8" rx="4" fill="#DCE6F2"/>
+              <rect x="20" y="46" width="240" height="8" rx="4" fill="#DCE6F2"/>
+              <rect x="20" y="62" width="240" height="8" rx="4" fill="#DCE6F2"/>
+              <circle cx="246" cy="20" r="5" fill="#164C8C"/>
+              <circle cx="230" cy="20" r="5" fill="#D6423C"/>
+              <!-- vents -->
+              <g class="louvers">
+                <rect x="16" y="92" width="248" height="10" rx="5" fill="#C9D6E6"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-copy reveal">
+        <span class="eyebrow">Sobre a J. Santos</span>
+        <h2 style="font-size:clamp(26px,3vw,34px); margin-bottom:18px;">Especialistas em climatização há anos na Grande São Paulo</h2>
+        <p>A J. Santos Ar Condicionado atende residências e empresas com um único objetivo: entregar climatização eficiente, silenciosa e duradoura, sem complicação para o cliente.</p>
+        <p>Da instalação à manutenção preventiva, cada visita é feita por uma equipe técnica especializada, com transparência no diagnóstico e no orçamento.</p>
+        <a href="https://wa.me/5511953505974" class="btn btn-primary" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Falar com um especialista
+        </a>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="num">100%</div>
+          <div class="lab">Orçamento sem compromisso</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">GSP</div>
+          <div class="lab">Cobertura em toda a Grande São Paulo</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">Res. & Com.</div>
+          <div class="lab">Atendimento residencial e comercial</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">08–17h</div>
+          <div class="lab">Segunda a sexta-feira</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVIÇOS ================= -->
+  <section class="section section-alt" id="servicos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">O que fazemos</span>
+        <h2>Serviços completos para o seu ar-condicionado</h2>
+        <p>Do primeiro projeto à manutenção contínua, cuidamos de cada etapa com técnicos qualificados e peças de qualidade.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Instalação</h3>
+          <p>Instalação completa com fixação segura, dimensionamento correto e acabamento profissional.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Quero%20instalar%20um%20ar-condicionado" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+          <h3>Manutenção</h3>
+          <p>Revisões periódicas que previnem falhas, prolongam a vida útil e mantêm a eficiência do equipamento.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Quero%20agendar%20uma%20manuten%C3%A7%C3%A3o" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+          <h3>Higienização</h3>
+          <p>Limpeza especializada que elimina fungos e bactérias, melhorando a qualidade do ar do ambiente.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Quero%20agendar%20uma%20higieniza%C3%A7%C3%A3o" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <h3>Carga de gás</h3>
+          <p>Verificação de pressão e recarga do gás refrigerante para restaurar a capacidade de resfriamento.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Preciso%20de%20carga%20de%20g%C3%A1s" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+          <h3>Limpeza química</h3>
+          <p>Higienização profunda de placas e serpentinas, recomendada para equipamentos com mais tempo de uso.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Quero%20uma%20limpeza%20qu%C3%ADmica" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-broom"></i></div>
+          <h3>Limpeza simples</h3>
+          <p>Limpeza de filtros e componentes externos para manter o desempenho no dia a dia.</p>
+          <a class="link" href="https://wa.me/5511953505974?text=Quero%20uma%20limpeza%20simples" target="_blank" rel="noopener">Solicitar <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DIFERENCIAIS ================= -->
+  <section class="section" id="diferenciais">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Por que a J. Santos</span>
+        <h2>Diferenciais que fazem a diferença no resultado</h2>
+        <p>Confiança construída em cada visita, do primeiro contato ao pós-serviço.</p>
+      </div>
+
+      <div class="diff-grid reveal">
+        <div class="diff-item">
+          <i class="fa-solid fa-user-gear"></i>
+          <h3>Equipe especializada</h3>
+          <p>Técnicos treinados para diagnosticar e resolver com precisão.</p>
+        </div>
+        <div class="diff-item">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Atendimento rápido</h3>
+          <p>Agendamento ágil e retorno rápido pelo WhatsApp.</p>
+        </div>
+        <div class="diff-item">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <h3>Grande São Paulo</h3>
+          <p>Cobertura ampla para atender sua região com agilidade.</p>
+        </div>
+        <div class="diff-item">
+          <i class="fa-solid fa-house"></i>
+          <h3>Residencial</h3>
+          <p>Soluções sob medida para apartamentos e casas.</p>
+        </div>
+        <div class="diff-item">
+          <i class="fa-solid fa-building"></i>
+          <h3>Comercial</h3>
+          <p>Atendimento para escritórios, lojas e comércios em geral.</p>
+        </div>
+        <div class="diff-item">
+          <i class="fa-solid fa-file-invoice-dollar"></i>
+          <h3>Orçamento sem compromisso</h3>
+          <p>Avaliação clara e transparente, sem letras miúdas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMO FUNCIONA ================= -->
+  <section class="section section-alt" id="como-funciona">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Processo</span>
+        <h2>Como funciona o atendimento</h2>
+        <p>Um caminho simples, do primeiro contato até o serviço concluído.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">1</div>
+          <h3>Contato</h3>
+          <p>Você chama no WhatsApp e descreve o que precisa.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">2</div>
+          <h3>Orçamento</h3>
+          <p>Enviamos uma avaliação clara, sem compromisso.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">3</div>
+          <h3>Agendamento</h3>
+          <p>Marcamos o melhor dia e horário para você.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">4</div>
+          <h3>Execução</h3>
+          <p>Serviço realizado com técnicos especializados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Vocês atendem em toda a Grande São Paulo? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Sim. Atendemos residências e empresas em toda a Grande São Paulo, com agendamento prévio pelo WhatsApp.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Qual o horário de atendimento? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Atendemos de segunda a sexta-feira, das 08h às 17h.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">O orçamento tem algum custo? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Não. O orçamento é feito sem compromisso, com total transparência sobre o serviço necessário.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Fazem manutenção residencial e comercial? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Sim, atendemos tanto imóveis residenciais quanto ambientes comerciais, com soluções adaptadas para cada caso.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Como faço para solicitar um serviço? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Basta chamar no WhatsApp através dos botões desta página e informar o que você precisa.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div class="cta-text">
+          <h2>Pronto para climatizar seu ambiente com quem entende do assunto?</h2>
+          <p>Fale agora com a J. Santos e receba um orçamento sem compromisso.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://wa.me/5511953505974?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20com%20a%20J.%20Santos%20Ar%20Condicionado." class="btn btn-secondary" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Pedir orçamento
+          </a>
+          <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand">
+          <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14 8 C24 14 28 26 20 40 C28 35 34 26 30 12" fill="none" stroke="#4F93DD" stroke-width="5" stroke-linecap="round"/>
+        <path d="M30 16 C36 22 38 30 32 38 C38 36 45 30 43 22 C41 27 37 24 37 18 C35 22 32 20 30 16 Z" fill="#E5504A"/>
+        <g transform="translate(33,32)" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 -6L0 6M-5 -3L5 3M-5 3L5 -3"/>
+        </g>
+      </svg>
+    </span>
+          J. Santos Ar Condicionado
+        </span>
+        <p>Instalação, manutenção e higienização de ar-condicionado para residências e empresas em toda a Grande São Paulo.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/5511953505974" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Instalação</a></li>
+          <li><a href="#servicos">Manutenção</a></li>
+          <li><a href="#servicos">Higienização</a></li>
+          <li><a href="#servicos">Carga de gás</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5511953505974" target="_blank" rel="noopener">(11) 95350-5974</a></li>
+          <li><a href="#top">Seg. a Sex., 08h–17h</a></li>
+          <li><a href="#top">Grande São Paulo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 J. Santos Ar Condicionado. Todos os direitos reservados.</span>
+      <span>CNPJ 46.463.864/0001-40</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5511953505974?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20com%20a%20J.%20Santos%20Ar%20Condicionado." class="float-whats" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path fill="#ffffff" d="M16.004 2.667c-7.363 0-13.333 5.97-13.333 13.333 0 2.351.615 4.616 1.781 6.62L2.667 29.333l6.87-1.802a13.27 13.27 0 0 0 6.467 1.646h.006c7.362 0 13.333-5.97 13.333-13.333 0-3.562-1.387-6.912-3.905-9.43a13.246 13.246 0 0 0-9.434-3.747Zm0 24.4h-.005a11.08 11.08 0 0 1-5.65-1.548l-.405-.24-4.077 1.069 1.088-3.975-.264-.408a11.062 11.062 0 0 1-1.695-5.906c0-6.116 4.978-11.093 11.096-11.093a11.02 11.02 0 0 1 7.844 3.253 11.02 11.02 0 0 1 3.247 7.848c0 6.116-4.978 11-11.179 11Zm6.08-8.29c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.527-.167-.749.167-.222.333-.86 1.083-1.055 1.305-.194.222-.388.25-.72.084-.334-.167-1.409-.52-2.685-1.657-.992-.885-1.663-1.978-1.858-2.311-.194-.334-.021-.514.146-.68.15-.15.334-.389.5-.583.167-.195.222-.334.334-.556.111-.222.055-.417-.028-.583-.083-.167-.749-1.806-1.027-2.474-.27-.65-.545-.562-.749-.573-.194-.01-.417-.012-.639-.012-.222 0-.583.083-.888.417-.305.333-1.166 1.14-1.166 2.778 0 1.639 1.194 3.222 1.361 3.444.166.222 2.352 3.591 5.699 5.035.796.344 1.417.549 1.901.703.799.254 1.526.218 2.101.132.641-.096 1.97-.805 2.247-1.583.278-.778.278-1.444.194-1.583-.083-.14-.305-.222-.638-.389Z"/>
+  </svg>
+</a>
+
+<style>
+  .wave{ stroke-dasharray: 14 10; animation: flow 3.6s linear infinite; }
+  .wave2{ animation-duration: 4.4s; animation-direction: reverse; }
+  .wave3{ animation-duration: 5.2s; }
+  @keyframes flow{ to{ stroke-dashoffset: -48; } }
+  .flake{ animation: drift 4s ease-in-out infinite; transform-origin:center; }
+  .f2{ animation-delay:.6s; }
+  .f3{ animation-delay:1.2s; }
+  @keyframes drift{
+    0%,100%{ transform: translateY(0) rotate(0deg); opacity:.55; }
+    50%{ transform: translateY(-8px) rotate(12deg); opacity:.85; }
+  }
+</style>
+
+<script>
+(function(){
+  "use strict";
+
+  // Header shadow on scroll
+  var header = document.getElementById('siteHeader');
+  var onScroll = function(){
+    if (window.scrollY > 12) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  };
+  document.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  // Mobile menu
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var isOpen = navLinks.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+        if (openItem !== item){
+          openItem.classList.remove('open');
+          openItem.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          openItem.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if (isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Scroll reveal
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+</body>
+</html>
